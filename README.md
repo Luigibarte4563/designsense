@@ -15,7 +15,7 @@ AI agents generate working code but often miss::
 - **Responsive behavior** (mobile-first, fluid layouts)
 
 designsense adds **always-on rules** + **optional visual styles** so agents produce production-ready UI by default..
-
+/
 ## Features
 
 | Feature | Description |
