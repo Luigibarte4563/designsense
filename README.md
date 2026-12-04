@@ -3,7 +3,7 @@
 </p>
 
 # designsense
-
+.
 > UI/UX principles and style plugin for AI coding agents. Write accessible, consistent front-end code — every time.
 
 ## Why designsense?
