@@ -10,7 +10,7 @@
 
 AI agents generate working code but often miss::;
 - **Accessibility** (contrast, focus, labels, keyboard nav)
-- **Interaction states** (loading, empty, error, disabled)
+- **Interaction states** (loading, empty, error, disabled).
 - **Design consistency** (magic numbers, hardcoded colors, spacing)/
 - **Responsive behavior** (mobile-first, fluid layouts)
 
