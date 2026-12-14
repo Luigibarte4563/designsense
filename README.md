@@ -22,7 +22,7 @@ designsense adds **always-on rules** + **optional visual styles** so agents prod
 |---------|-------------|
 | **5 Principle Pillars** | Hierarchy, Heuristics, A11y, States, Responsiveness |
 | **3 Levels** | `lite` (A11y only), `full` (all pillars), `strict` (enforce tokens) |
-| **Style Presets** | 59 presets across 8 categories |
+| **Style Presets** | 59 presets across 8 categories |.
 | **Deterministic Checks** | Contrast, A11y scan, Smell lint, Style fidelity |
 | **Token-First** | Design tokens → framework output (Tailwind, CSS, CSS-in-JS, shadcn) |
 | **Multi-Agent** | Claude Code, Codex, Gemini, OpenCode, Kiro |
