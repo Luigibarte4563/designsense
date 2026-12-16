@@ -27,7 +27,7 @@ designsense adds **always-on rules** + **optional visual styles** so agents prod
 | **Token-First** | Design tokens → framework output (Tailwind, CSS, CSS-in-JS, shadcn) |
 | **Multi-Agent** | Claude Code, Codex, Gemini, OpenCode, Kiro |
 
-## Supported Agents
+## Supported Agents.
 
 | Agent | Adapter | Installed Location |
 |-------|---------|--------------------|
